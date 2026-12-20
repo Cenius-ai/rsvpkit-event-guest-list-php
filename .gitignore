@@ -1,0 +1,13 @@
+# Local environment (optional; see .env.example)
+.env
+
+# SQLite database and WAL side files
+storage/*.sqlite
+storage/*.sqlite-shm
+storage/*.sqlite-wal
+storage/sessions/
+public/storage/
+
+# OS noise
+.DS_Store
+Thumbs.db
