@@ -43,7 +43,7 @@ See [`INSTALL.md`](INSTALL.md) for full setup and usage instructions.
 
 ## Architecture
 
-Folder layout: `public/`, `src/`, `storage/`, `tests/`. `./install.sh` gets you from a fresh clone to a running instance with sample data in a single step. Built in PHP (66 files). Full setup details: [`INSTALL.md`](INSTALL.md).
+Folder layout: `public/`, `src/`, `storage/`, `tests/`. `./install.sh` gets you from a fresh clone to a running instance with sample data in a single step. Built in PHP (54 files). Full setup details: [`INSTALL.md`](INSTALL.md).
 
 ## Usage guide
 
